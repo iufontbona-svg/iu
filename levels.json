@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "latestAppBuild": 1,
+  "storeUrl": "",
+  "levels": [
+    {
+      "name": "Comunidad 1 · Doble guardia",
+      "len": 50,
+      "time": 120,
+      "theme": 4,
+      "items": [
+        { "k": "Guard", "x": 10, "a": 2.6 },
+        { "k": "Door", "x": 17 },
+        { "k": "Guard", "x": 24, "a": 2.6 },
+        { "k": "Laser", "x": 31, "a": 2.4, "b": 1.2 },
+        { "k": "Door", "x": 38 },
+        { "k": "Plate", "x": 44 }
+      ],
+      "hints": [
+        { "x": 3, "text": "Nivel descargado: ¡el actualizador funciona!" }
+      ]
+    },
+    {
+      "name": "Comunidad 2 · Fuego y viento",
+      "len": 54,
+      "time": 130,
+      "theme": 1,
+      "items": [
+        { "k": "Flame", "x": 9, "a": 3.2, "b": 1.2 },
+        { "k": "Fan", "x": 16, "a": 4.4, "b": 2.2 },
+        { "k": "Door", "x": 23 },
+        { "k": "Flame", "x": 30, "a": 3.2, "b": 1.2, "c": 1.6 },
+        { "k": "LowLaser", "x": 37 },
+        { "k": "Door", "x": 43 },
+        { "k": "Guard", "x": 48, "a": 2.0 }
+      ],
+      "hints": []
+    }
+  ]
+}
